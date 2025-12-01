@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redux Todo List</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/redux/4.2.1/redux.min.js"></script>
+  </head>
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>My Tasks</h1>
+        <p class="subtitle">Stay organized and productive</p>
+      </header>
+
+      <div class="input-group">
+        <input type="text" id="todo-input" placeholder="What needs to be done?" />
+        <button id="add-btn">Add Task</button>
+      </div>
+
+      <ul id="todo-list" class="todo-list">
+        <!-- Todos will be injected here -->
+      </ul>
+      
+      <div class="empty-state" id="empty-state">
+        <p>No tasks yet. Add one above!</p>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
